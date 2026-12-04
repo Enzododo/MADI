@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.noteflow.app-mergeDebugResources-52:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Pichu\\.gradle\\caches\\8.12.1\\transforms\\03e03985f9b66d580a07f1684f88a57b\\transformed\\material3-release\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

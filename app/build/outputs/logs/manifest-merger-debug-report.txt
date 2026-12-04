@@ -1,0 +1,331 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:2:1-18:12
+INJECTED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:2:1-18:12
+INJECTED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:2:1-18:12
+INJECTED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:2:1-18:12
+MERGED from [androidx.navigation:navigation-common:2.8.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\e8fed7c4d430656c481d9b03b5550e1d\transformed\navigation-common-2.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\7455459f29798ed3a168ec257bc174f0\transformed\navigation-runtime-2.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\1b6a82f1516b68ceb03eaa47f6d3b291\transformed\navigation-common-ktx-2.8.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\0efedebcdd96fca89a12b0f802934d3a\transformed\navigation-runtime-ktx-2.8.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\2c70bbd3e4a706c4b6bc2e398c458eac\transformed\navigation-compose-2.8.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.9.2] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\131d4ea4f1bbe344e2f1a96bac8c11f7\transformed\activity-1.9.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material3:material3-android:1.3.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\03e03985f9b66d580a07f1684f88a57b\transformed\material3-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\31bf9f05fd295ea991ead7256c16343c\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\90faa39d2e5c7ace7c28dfb55cdf973c\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\abc5811625cf4707405515ff7ce3acf7\transformed\animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\2dec9b941f8d24f3c84d4d85eff959e6\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\e5b3307ad654b2071824c3ce17128369\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\8a022a2d4379a29bbd42fd72a0b35189\transformed\animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\cbca28207e30398923349ac847920be7\transformed\foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\c2b5cd875db770c3d86b53abf6b24ca1\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\11823606af080b5b2e92e2923d9bd3ad\transformed\ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\417c39b486595a994efe79dc68ab8bd9\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\50288498698d45a90281beae47b03cac\transformed\ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\d6981803e817175d23c5e4bef251a4ef\transformed\ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\59279fa94941f5993d43b19bbee446ff\transformed\ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\758dfcef1c7fc433138f162208ce2b38\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\45403edb7df2e95ea03887d4a23230ce\transformed\graphics-path-1.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\fef47eec81586d87bf2e2b0dba9b5ee6\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\855a215e8a25332cd45aeb161e791d87\transformed\core-ktx-1.13.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.13.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\b6d1481b855043edbeec884200457a64\transformed\core-1.13.1\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\d93871ad3e640075fbb986735a7c9030\transformed\lifecycle-process-2.8.5\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\f5fe7ce8bc53db44cf9b5038b02a1aad\transformed\lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\f385871653f0bfac8ee68277a8a97aa3\transformed\lifecycle-livedata-core-2.8.5\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\ee05fbe31d2c4f236b0b8d56f9272f65\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\57a851c4a536428849a2e5307b21d0c4\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\59c43dd901d8812a5f0de750dd9fc9b6\transformed\lifecycle-viewmodel-savedstate-2.8.5\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\495135c9fb7f5c5b7845b5d3b8004051\transformed\lifecycle-viewmodel-ktx-2.8.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\f8baa6b71bd4d7869238155f89bdae95\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\4d2fbef2380ca434650a32cef596cfb7\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\d160ecdca09d23869b69dbe14e816516\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\46736d6f165e0c08005febb6e0b12d63\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.9.2] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\1919d4c8cb74040bba3a2b9e5479f3f2\transformed\activity-ktx-1.9.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.9.2] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\4de90105422b786e15a15f03326ca25c\transformed\activity-compose-1.9.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\0045a65b29dace211a2b0e3605ad3f9c\transformed\room-runtime-2.6.1\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\5e37ec04b76f83d473e761a60aec7490\transformed\room-ktx-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\094fbf5d1b894332ffc314fb41860c8d\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\9a3660c4412765c60c8718f1bad41c98\transformed\sqlite-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\359d1258c3f560404e150958feb56b4a\transformed\datastore-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\813654411bca41d13648fcd2d0b498c0\transformed\datastore-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\8ba7dece2b4912603cd1241cb326ff69\transformed\datastore-preferences-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\ea331fa7c8f514f4d516a673f08a26c5\transformed\runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\7b9eebf8d80cc101baf89e50505dbb1d\transformed\runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\f861478f8711b54ae58b91bd3d41ead1\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\388f0d4c25c06b40e41490cb5a76e39d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\bac7149393203fd95d2eb78a874a5e97\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\fbe4dd9bbe689b6beb3626fb08c7299b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\a3c38fbd49e7bd341fe24521dc45a18b\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\f6f8b1afbc950376e821e14658ffb62f\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:2:11-69
+application
+ADDED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:3:5-17:19
+INJECTED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:3:5-17:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\758dfcef1c7fc433138f162208ce2b38\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\758dfcef1c7fc433138f162208ce2b38\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\b6d1481b855043edbeec884200457a64\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\b6d1481b855043edbeec884200457a64\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\d93871ad3e640075fbb986735a7c9030\transformed\lifecycle-process-2.8.5\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\d93871ad3e640075fbb986735a7c9030\transformed\lifecycle-process-2.8.5\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\0045a65b29dace211a2b0e3605ad3f9c\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\0045a65b29dace211a2b0e3605ad3f9c\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\388f0d4c25c06b40e41490cb5a76e39d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\388f0d4c25c06b40e41490cb5a76e39d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\fbe4dd9bbe689b6beb3626fb08c7299b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\fbe4dd9bbe689b6beb3626fb08c7299b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\b6d1481b855043edbeec884200457a64\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:6:9-33
+	android:allowBackup
+		ADDED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:5:9-35
+	android:theme
+		ADDED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:7:9-46
+	android:name
+		ADDED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:4:9-36
+activity#com.noteflow.app.MainActivity
+ADDED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:8:9-16:20
+	android:windowSoftInputMode
+		ADDED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:11:13-55
+	android:exported
+		ADDED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:10:13-36
+	android:name
+		ADDED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:9:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:12:13-15:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:13:17-69
+	android:name
+		ADDED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:13:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:14:17-77
+	android:name
+		ADDED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml:14:27-74
+uses-sdk
+INJECTED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml
+MERGED from [androidx.navigation:navigation-common:2.8.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\e8fed7c4d430656c481d9b03b5550e1d\transformed\navigation-common-2.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\e8fed7c4d430656c481d9b03b5550e1d\transformed\navigation-common-2.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\7455459f29798ed3a168ec257bc174f0\transformed\navigation-runtime-2.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\7455459f29798ed3a168ec257bc174f0\transformed\navigation-runtime-2.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\1b6a82f1516b68ceb03eaa47f6d3b291\transformed\navigation-common-ktx-2.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\1b6a82f1516b68ceb03eaa47f6d3b291\transformed\navigation-common-ktx-2.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\0efedebcdd96fca89a12b0f802934d3a\transformed\navigation-runtime-ktx-2.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\0efedebcdd96fca89a12b0f802934d3a\transformed\navigation-runtime-ktx-2.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\2c70bbd3e4a706c4b6bc2e398c458eac\transformed\navigation-compose-2.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\2c70bbd3e4a706c4b6bc2e398c458eac\transformed\navigation-compose-2.8.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.9.2] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\131d4ea4f1bbe344e2f1a96bac8c11f7\transformed\activity-1.9.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.2] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\131d4ea4f1bbe344e2f1a96bac8c11f7\transformed\activity-1.9.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\03e03985f9b66d580a07f1684f88a57b\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\03e03985f9b66d580a07f1684f88a57b\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\31bf9f05fd295ea991ead7256c16343c\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\31bf9f05fd295ea991ead7256c16343c\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\90faa39d2e5c7ace7c28dfb55cdf973c\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\90faa39d2e5c7ace7c28dfb55cdf973c\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\abc5811625cf4707405515ff7ce3acf7\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\abc5811625cf4707405515ff7ce3acf7\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\2dec9b941f8d24f3c84d4d85eff959e6\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\2dec9b941f8d24f3c84d4d85eff959e6\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\e5b3307ad654b2071824c3ce17128369\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\e5b3307ad654b2071824c3ce17128369\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\8a022a2d4379a29bbd42fd72a0b35189\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\8a022a2d4379a29bbd42fd72a0b35189\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\cbca28207e30398923349ac847920be7\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\cbca28207e30398923349ac847920be7\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\c2b5cd875db770c3d86b53abf6b24ca1\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\c2b5cd875db770c3d86b53abf6b24ca1\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\11823606af080b5b2e92e2923d9bd3ad\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\11823606af080b5b2e92e2923d9bd3ad\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\417c39b486595a994efe79dc68ab8bd9\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\417c39b486595a994efe79dc68ab8bd9\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\50288498698d45a90281beae47b03cac\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\50288498698d45a90281beae47b03cac\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\d6981803e817175d23c5e4bef251a4ef\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\d6981803e817175d23c5e4bef251a4ef\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\59279fa94941f5993d43b19bbee446ff\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\59279fa94941f5993d43b19bbee446ff\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\758dfcef1c7fc433138f162208ce2b38\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\758dfcef1c7fc433138f162208ce2b38\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\45403edb7df2e95ea03887d4a23230ce\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\45403edb7df2e95ea03887d4a23230ce\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\fef47eec81586d87bf2e2b0dba9b5ee6\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\fef47eec81586d87bf2e2b0dba9b5ee6\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\855a215e8a25332cd45aeb161e791d87\transformed\core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\855a215e8a25332cd45aeb161e791d87\transformed\core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\b6d1481b855043edbeec884200457a64\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\b6d1481b855043edbeec884200457a64\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\d93871ad3e640075fbb986735a7c9030\transformed\lifecycle-process-2.8.5\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\d93871ad3e640075fbb986735a7c9030\transformed\lifecycle-process-2.8.5\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\f5fe7ce8bc53db44cf9b5038b02a1aad\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\f5fe7ce8bc53db44cf9b5038b02a1aad\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\f385871653f0bfac8ee68277a8a97aa3\transformed\lifecycle-livedata-core-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\f385871653f0bfac8ee68277a8a97aa3\transformed\lifecycle-livedata-core-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\ee05fbe31d2c4f236b0b8d56f9272f65\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\ee05fbe31d2c4f236b0b8d56f9272f65\transformed\lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\57a851c4a536428849a2e5307b21d0c4\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\57a851c4a536428849a2e5307b21d0c4\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\59c43dd901d8812a5f0de750dd9fc9b6\transformed\lifecycle-viewmodel-savedstate-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\59c43dd901d8812a5f0de750dd9fc9b6\transformed\lifecycle-viewmodel-savedstate-2.8.5\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\495135c9fb7f5c5b7845b5d3b8004051\transformed\lifecycle-viewmodel-ktx-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\495135c9fb7f5c5b7845b5d3b8004051\transformed\lifecycle-viewmodel-ktx-2.8.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\f8baa6b71bd4d7869238155f89bdae95\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\f8baa6b71bd4d7869238155f89bdae95\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\4d2fbef2380ca434650a32cef596cfb7\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\4d2fbef2380ca434650a32cef596cfb7\transformed\lifecycle-viewmodel-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\d160ecdca09d23869b69dbe14e816516\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\d160ecdca09d23869b69dbe14e816516\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\46736d6f165e0c08005febb6e0b12d63\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\46736d6f165e0c08005febb6e0b12d63\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.2] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\1919d4c8cb74040bba3a2b9e5479f3f2\transformed\activity-ktx-1.9.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.2] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\1919d4c8cb74040bba3a2b9e5479f3f2\transformed\activity-ktx-1.9.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.2] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\4de90105422b786e15a15f03326ca25c\transformed\activity-compose-1.9.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.2] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\4de90105422b786e15a15f03326ca25c\transformed\activity-compose-1.9.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\0045a65b29dace211a2b0e3605ad3f9c\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\0045a65b29dace211a2b0e3605ad3f9c\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\5e37ec04b76f83d473e761a60aec7490\transformed\room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\5e37ec04b76f83d473e761a60aec7490\transformed\room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\094fbf5d1b894332ffc314fb41860c8d\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\094fbf5d1b894332ffc314fb41860c8d\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\9a3660c4412765c60c8718f1bad41c98\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\9a3660c4412765c60c8718f1bad41c98\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\359d1258c3f560404e150958feb56b4a\transformed\datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\359d1258c3f560404e150958feb56b4a\transformed\datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\813654411bca41d13648fcd2d0b498c0\transformed\datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\813654411bca41d13648fcd2d0b498c0\transformed\datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\8ba7dece2b4912603cd1241cb326ff69\transformed\datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\8ba7dece2b4912603cd1241cb326ff69\transformed\datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\ea331fa7c8f514f4d516a673f08a26c5\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\ea331fa7c8f514f4d516a673f08a26c5\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\7b9eebf8d80cc101baf89e50505dbb1d\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\7b9eebf8d80cc101baf89e50505dbb1d\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\f861478f8711b54ae58b91bd3d41ead1\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\f861478f8711b54ae58b91bd3d41ead1\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\388f0d4c25c06b40e41490cb5a76e39d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\388f0d4c25c06b40e41490cb5a76e39d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\bac7149393203fd95d2eb78a874a5e97\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\bac7149393203fd95d2eb78a874a5e97\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\fbe4dd9bbe689b6beb3626fb08c7299b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\fbe4dd9bbe689b6beb3626fb08c7299b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\a3c38fbd49e7bd341fe24521dc45a18b\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\a3c38fbd49e7bd341fe24521dc45a18b\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\f6f8b1afbc950376e821e14658ffb62f\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\f6f8b1afbc950376e821e14658ffb62f\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\Pichu\Downloads\NoteFlow\NoteFlow\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\758dfcef1c7fc433138f162208ce2b38\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\d93871ad3e640075fbb986735a7c9030\transformed\lifecycle-process-2.8.5\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\d93871ad3e640075fbb986735a7c9030\transformed\lifecycle-process-2.8.5\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\fbe4dd9bbe689b6beb3626fb08c7299b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\fbe4dd9bbe689b6beb3626fb08c7299b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\758dfcef1c7fc433138f162208ce2b38\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\758dfcef1c7fc433138f162208ce2b38\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\758dfcef1c7fc433138f162208ce2b38\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\758dfcef1c7fc433138f162208ce2b38\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\758dfcef1c7fc433138f162208ce2b38\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\758dfcef1c7fc433138f162208ce2b38\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\758dfcef1c7fc433138f162208ce2b38\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\b6d1481b855043edbeec884200457a64\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\b6d1481b855043edbeec884200457a64\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\b6d1481b855043edbeec884200457a64\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+permission#com.noteflow.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\b6d1481b855043edbeec884200457a64\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\b6d1481b855043edbeec884200457a64\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\b6d1481b855043edbeec884200457a64\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\b6d1481b855043edbeec884200457a64\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\b6d1481b855043edbeec884200457a64\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+uses-permission#com.noteflow.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\b6d1481b855043edbeec884200457a64\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\b6d1481b855043edbeec884200457a64\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\d93871ad3e640075fbb986735a7c9030\transformed\lifecycle-process-2.8.5\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\d93871ad3e640075fbb986735a7c9030\transformed\lifecycle-process-2.8.5\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.5] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\d93871ad3e640075fbb986735a7c9030\transformed\lifecycle-process-2.8.5\AndroidManifest.xml:30:17-78
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\0045a65b29dace211a2b0e3605ad3f9c\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\0045a65b29dace211a2b0e3605ad3f9c\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\0045a65b29dace211a2b0e3605ad3f9c\transformed\room-runtime-2.6.1\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\0045a65b29dace211a2b0e3605ad3f9c\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\0045a65b29dace211a2b0e3605ad3f9c\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Pichu\.gradle\caches\8.12.1\transforms\98fe93497d3d7ce453ac3c6b065a1d6c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
